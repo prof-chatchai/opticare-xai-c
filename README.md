@@ -19,6 +19,8 @@ Authors: Chatchai Tritham, Chattabhorn Tritham, Supaphorn Akkapin and Pichitpong
 
 Python 3 with NumPy and scikit-learn (the reference run used scikit-learn 1.8.0 and NumPy 2.3.5): `python experiment.py`. Expected output matches `results.json`; floating-point values in the last digits may differ by platform and library version.
 
+A rerun from a fresh clone on 18 December 2026 (Python 3.11.15, scikit-learn 1.9.0, NumPy 2.4.6, Windows) reproduced every value in `results.json` except the last digits of one Brier score (`C_public_dataset.low_radius.brier`: 0.0074889438001675065 in the rerun, 0.007488943800167502 in the reference run).
+
 ## Status
 
 Research prototype. The inputs are constructed or public benchmark instances; nothing here is clinically validated, and no result should be read as evidence of operational performance. Archived evidence packages are not redistributed in this repository.
