@@ -1,0 +1,27 @@
+{
+  "B_grid_points": 51,
+  "B_target_range": [
+    -1,
+    1
+  ],
+  "C_pairwise_independent_distributions": 2,
+  "C_triple_range": [
+    0.0,
+    0.25
+  ],
+  "C_public_dataset": {
+    "low_radius": {
+      "n": 108,
+      "positive_fraction": 0.9722222222222222,
+      "accuracy": 0.9907407407407407,
+      "brier": 0.007488943800167502
+    },
+    "high_radius": {
+      "n": 120,
+      "positive_fraction": 0.31666666666666665,
+      "accuracy": 0.9583333333333334,
+      "brier": 0.031533698195036965
+    }
+  },
+  "limitations": "constructed feature partition, class mix confounding, no transport guarantee; B synthetic mathematical control only"
+}
