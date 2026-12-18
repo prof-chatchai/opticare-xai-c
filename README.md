@@ -2,7 +2,7 @@
 
 Control script and recorded output belonging to the audit of Manuscript C in the same research line (see `opticare-xai-a`).
 
-Authors: Chatchai Tritham, Chattabhorn Tritham, Supaphorn Akkapin and Pichitpong Soontornpipit.
+Authors: Chatchai Tritham, Chattabhorn Tritham, Supaphorn Akkapin, Somprattana Chandharakool and Pichitpong Soontornpipit (corresponding author).
 
 ## What this repository is, and is not
 
